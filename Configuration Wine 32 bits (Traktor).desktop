@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Configuration Wine 32 bits (Traktor)
+Comment=Ouvre winecfg sur le profil Wine 32 bits de Traktor et Native Access
+Exec=/usr/bin/env WINEPREFIX=/home/deeptronic/.local/share/traktorxdeeptronic/wine32 WINEARCH=win32 /usr/bin/winecfg
+Icon=preferences-system
+Terminal=false
+StartupNotify=true
+Categories=System;

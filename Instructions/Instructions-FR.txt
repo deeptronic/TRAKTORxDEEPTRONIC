@@ -1,0 +1,136 @@
+(Ce projet ne s'applique qu'aux distributions de Linux basées sur Debian.)
+
+================================================================
+TRAKTORxDEEPTRONIC - INSTRUCTIONS D'INSTALLATION
+================================================================
+
+Tous les fichiers nécessaires se trouvent dans le dossier d'installation.
+
+Respectez l'ordre ci-dessous. Ne supprimez aucun fichier pendant
+l'installation. Gardez une connexion Internet ouverte.
+
+----------------------------------------------------------------
+ÉTAPE 1 - Installer Wine 32 bits
+----------------------------------------------------------------
+
+Double-cliquez sur :
+
+    Install 32-bit Wine (before the .deb).desktop
+
+- Saisissez le mot de passe administrateur quand il est demandé.
+- Une fenêtre de progression s'affiche : téléchargement et
+  installation de Wine 32 bits. Cela peut durer plusieurs minutes.
+  Ne fermez pas la fenêtre.
+- À la fin, un message confirme l'installation.
+
+Si le message indique que Wine 32 bits est déjà installé,
+passez directement à l'étape 2.
+
+----------------------------------------------------------------
+ÉTAPE 2 - Installer l'environnement optimisé (paquet .deb)
+----------------------------------------------------------------
+
+Double-cliquez sur :
+
+    wine-optimized-for-TRAKTORxDEEPTRONIC.deb
+
+- Cliquez sur « Installer » dans le gestionnaire de paquets.
+- Saisissez le mot de passe administrateur.
+- Cela installe les réglages optimisés pour Native Access et
+  Traktor 2.6.3 : profil Wine 32 bits, Windows 7, ALSA,
+  vcrun2010, vcrun2013 et corefonts.
+
+----------------------------------------------------------------
+ÉTAPE 3 - Maintenant, redémarrez votre ordinateur
+----------------------------------------------------------------
+
+Maintenant, redémarrez votre ordinateur.
+
+----------------------------------------------------------------
+ÉTAPE 4 - Installer Native Access 1.14.1
+----------------------------------------------------------------
+
+Double-cliquez sur :
+
+    Native-Access-TRAKTORxDEEPTRONIC.exe
+
+- Au premier lancement, une fenêtre « Création du profil Wine »
+  peut rester ouverte plusieurs minutes. Ne la fermez pas.
+- L'installateur de Native Access s'ouvre ensuite : terminez
+  l'installation normalement.
+
+----------------------------------------------------------------
+ÉTAPE 5 - Ouvrir Native Access avec votre compte
+----------------------------------------------------------------
+
+Ouvrez Native Access, puis connectez-vous avec votre compte
+officiel (adresse e-mail et mot de passe).
+Laissez Native Access ouvert.
+
+----------------------------------------------------------------
+ÉTAPE 6 - Installer Traktor 2.6.3
+----------------------------------------------------------------
+
+Double-cliquez sur :
+
+    TRAKTORxDEEPTRONIC-2.6.3.exe
+
+- L'installateur de Traktor 2.6.3 s'ouvre dans Wine.
+- Terminez l'installation en gardant les réglages par défaut.
+
+----------------------------------------------------------------
+ÉTAPE 7 - Activer Traktor 2.6.3 avec la clé officielle
+----------------------------------------------------------------
+
+Rouvrez Native Access.
+
+- Repérez « TRAKTOR 2 2.6.3 » dans la liste des produits.
+- Cliquez sur « Activer » et saisissez le numéro de votre clé
+  officielle lorsque le champ est demandé.
+- Si Native Access propose une version plus récente, refusez :
+  conservez la version 2.6.3.
+
+----------------------------------------------------------------
+IMPORTANT - NE PAS FAIRE DE MISE À JOUR
+----------------------------------------------------------------
+
+N'utilisez PAS les boutons « Update » / « Mise à jour » de
+Native Access pour Traktor, Controller Editor ni pour les
+autres applications Native Instruments déjà installées.
+
+Une mise à jour remplacerait les versions 2.6.3 et 2.6.2 et
+casserait la compatibilité de ce projet.
+
+----------------------------------------------------------------
+DISQUE DUR EXTERNE OU DISQUE DUR SUR LE PC - Lecture des fichiers (facultatif)
+----------------------------------------------------------------
+
+Pour que Traktor voie les fichiers du disque dur externe ou du disque dur
+sur le PC comme lecteur A:\ :
+
+- Double-cliquez sur :
+      Configuration Wine 32 bits (Traktor).desktop
+- Dans l'onglet « Lecteurs » / « Drives », vérifiez que A: pointe
+  vers le point de montage du disque.
+- Si la lettre A: n'apparaît pas, fermez Traktor avant d'ouvrir
+  cette fenêtre, puis relancez Traktor.
+
+Le disque dur externe ou le disque dur sur le PC ne doit jamais être
+modifié ni formaté.
+
+----------------------------------------------------------------
+RÉCAPITULATIF RAPIDE
+----------------------------------------------------------------
+
+1. Install 32-bit Wine (before the .deb).desktop
+2. wine-optimized-for-TRAKTORxDEEPTRONIC.deb
+3. Maintenant, redémarrez votre ordinateur.
+4. Native-Access-TRAKTORxDEEPTRONIC.exe
+5. Connexion au compte Native Access
+6. TRAKTORxDEEPTRONIC-2.6.3.exe
+7. Retour dans Native Access : activation avec la clé officielle
+8. Aucune mise à jour des applications installées
+
+================================================================
+Fin des instructions
+================================================================
