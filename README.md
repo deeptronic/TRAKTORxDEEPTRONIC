@@ -40,3 +40,7 @@ Not affiliated with Native Instruments.
 ## Website
 
 The GitHub Pages site is available at: https://deeptronic.github.io/TRAKTORxDEEPTRONIC/
+
+## Contact
+
+For questions or additional information: deeptronic1982@gmail.com
