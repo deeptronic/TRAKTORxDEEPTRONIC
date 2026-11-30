@@ -19,6 +19,9 @@ Please do not upload cracked, pirated, or license-bypassing files to this reposi
 
 ## Downloads
 
+- [TRAKTORxDEEPTRONIC-instructions-and-config.zip](https://github.com/deeptronic/TRAKTORxDEEPTRONIC/releases/download/v1.0.0/TRAKTORxDEEPTRONIC-instructions-and-config.zip) — instructions (9 languages), `.desktop` files, README and site
+- [Configuration Wine 32 bits (Traktor).desktop](https://github.com/deeptronic/TRAKTORxDEEPTRONIC/releases/download/v1.0.0/Configuration.Wine.32.bits.Traktor.desktop)
+- [Install 32-bit Wine (before the .deb).desktop](https://github.com/deeptronic/TRAKTORxDEEPTRONIC/releases/download/v1.0.0/Install.32-bit.Wine.before.the.deb.desktop)
 - [wine-optimized-for-TRAKTORxDEEPTRONIC.deb](https://github.com/deeptronic/TRAKTORxDEEPTRONIC/releases/download/v1.0.0/wine-optimized-for-TRAKTORxDEEPTRONIC.deb)
 - [TRAKTORxDEEPTRONIC-2.6.3.exe](https://github.com/deeptronic/TRAKTORxDEEPTRONIC/releases/download/v1.0.0/TRAKTORxDEEPTRONIC-2.6.3.exe)
 - [Native-Access-TRAKTORxDEEPTRONIC.exe](https://github.com/deeptronic/TRAKTORxDEEPTRONIC/releases/download/v1.0.0/Native-Access-TRAKTORxDEEPTRONIC.exe)
